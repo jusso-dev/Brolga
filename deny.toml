@@ -36,7 +36,9 @@ db-urls = ["https://github.com/rustsec/advisory-db"]
 #
 # Format:
 #   { id = "RUSTSEC-0000-0000", reason = "why unavoidable; compensating control; review by YYYY-MM-DD" }
-ignore = []
+ignore = [
+    { id = "RUSTSEC-2026-0459", reason = "rusqlite 0.37 pinned for MSRV 1.88.0 (libsqlite3-sys >=0.38 requires Rust >=1.89); Brolga SQLite stores are local operator-controlled databases; review by 2027-03-01" },
+]
 
 # -------------------------------------------------------------------------------------------------
 # Licences

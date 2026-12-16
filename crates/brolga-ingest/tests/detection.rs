@@ -61,7 +61,7 @@ fn sigma_parser_claims_its_fixture() {
         "application/x-yaml",
         Some("rules.yml"),
         SIGMA_RULES.as_bytes(),
-        SIGMA_RULES.len() as u64,
+        u64::try_from(SIGMA_RULES.len()).expect("fixture length fits in u64"),
     );
     let candidate = parser.detect(&hint);
     assert!(
