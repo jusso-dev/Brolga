@@ -44,7 +44,7 @@
 //! `csv` prefixes any value beginning `=`, `+`, `-`, `@`, a tab, or a carriage return with a single
 //! quote. A CSV of threat intelligence is opened in a spreadsheet by definition, and a cell reading
 //! `=cmd|'/c calc'!A0` executes on open in several of them. The value came from a feed; the feed is
-//! untrusted; the consumer is a spreadsheet. See [`csv`] for the whole argument.
+//! untrusted; the consumer is a spreadsheet. See `csv` for the whole argument.
 
 #![forbid(unsafe_code)]
 

@@ -738,8 +738,14 @@ fn two_stix_indicators_for_one_address_derive_one_observable() {
     let from_first = claims_about(&first, &address);
     let from_second = claims_about(&second, &address);
 
-    assert!(!from_first.is_empty(), "the first STIX indicator mapped nothing");
-    assert!(!from_second.is_empty(), "the second STIX indicator mapped nothing");
+    assert!(
+        !from_first.is_empty(),
+        "the first STIX indicator mapped nothing"
+    );
+    assert!(
+        !from_second.is_empty(),
+        "the second STIX indicator mapped nothing"
+    );
     assert_eq!(
         from_first[0].subject, from_second[0].subject,
         "both STIX paths must address one observable"
